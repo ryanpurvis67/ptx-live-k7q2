@@ -1,8 +1,8 @@
 {
  "event": "PTXB6",
  "page": 13,
- "built": "2026-12-02 23:39:04",
- "built_ts": 1796251157173,
+ "built": "2026-12-02 23:45:22",
+ "built_ts": 1796251535975,
  "test": false,
  "mode": "attendance",
  "registration": {
