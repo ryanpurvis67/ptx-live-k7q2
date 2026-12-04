@@ -1,8 +1,8 @@
 {
  "event": "PTXB6",
  "page": 13,
- "built": "2026-12-04 10:32:44",
- "built_ts": 1796380364249,
+ "built": "2026-12-04 11:38:50",
+ "built_ts": 1796380748927,
  "test": false,
  "mode": "attendance",
  "registration": {
@@ -514,5 +514,5 @@
    ]
   }
  ],
- "error": "JET pull failed: TimeoutError"
+ "error": null
 }
